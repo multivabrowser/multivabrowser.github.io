@@ -1,0 +1,2 @@
+# app-ads.txt for Multiva Browser
+# Add your AdMob publisher line here when ads are activated.
