@@ -64,9 +64,9 @@ footer img{width:34px;height:34px;margin-bottom:8px}
 <section id="download" style="padding-top:6px"><div class="wrap"><div class="dl">
 <h2>Download Multiva Browser</h2>
 <p>Version 1.0.0 for Android. Free, with ads. Adding a new profile includes a short ad page — if an ad does not load, check your connection and turn off any VPN or proxy, then try again.</p>
-<span class="store">APKPure<small>Coming soon</small></span><span class="store">More stores<small>Coming soon</small></span>
-<div class="note">Store links will appear here as soon as the listing is published.</div>
+<a class="store" href="https://github.com/multivabrowser/multivabrowser.github.io/releases/download/v1.0.0/Multiva-Browser-1.0.0.apk">Download APK<small>Version 1.0.0 · 2.8 MB</small></a><span class="store"><span id="download-count">0</span> downloads<small>Counted by GitHub</small></span>
+<div class="note">Direct APK download while app store listings are being reviewed.</div>
 </div></div></section>
 <footer><div class="wrap"><img src="images/logo.png" alt=""><br><b style="color:var(--ink)">Multiva Browser</b> — One App. Many Identities.<br><a href="privacy.html">Privacy Policy</a> · <a href="download.html">Download</a></div></footer>
-</body>
+<script>fetch('https://api.github.com/repos/multivabrowser/multivabrowser.github.io/releases/tags/v1.0.0').then(r=>r.json()).then(d=>{const a=(d.assets||[]).find(x=>x.name==='Multiva-Browser-1.0.0.apk');if(a)document.getElementById('download-count').textContent=a.download_count.toLocaleString('en-US');}).catch(()=>{});</script></body>
 </html>
