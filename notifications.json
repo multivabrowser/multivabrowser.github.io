@@ -1,1 +1,14 @@
-[{"id":"welcome-2026-12-31","title":"Welcome to Multiva Browser","body":"Notifications are working. Updates and important announcements will appear here.","url":"https://multivabrowser.github.io/"}]
+[
+  {
+    "id": "update-1-0-1",
+    "title": "Update available: Multiva Browser 1.0.1",
+    "body": "Multiva Browser 1.0.1 is the latest version with the newest features, including up to 100 profiles, Chat, notifications, a draggable sidebar icon, and Refresh, with no ads. Updating will not delete the profiles you have already created.",
+    "url": "https://github.com/multivabrowser/multivabrowser.github.io/releases/download/v1.0.1/Multiva-Browser-1.0.1.apk"
+  },
+  {
+    "id": "welcome-2026-12-31",
+    "title": "Welcome to Multiva Browser",
+    "body": "Notifications are working. Updates and important announcements will appear here.",
+    "url": "https://multivabrowser.github.io/"
+  }
+]
